@@ -1,5 +1,5 @@
-Constantes de intervalo de valores
-
+### Contantes
+Intervalos
 ```cpp
 const int MIN_COORDINATE_X = 0;
 const int MAX_COORDINATE_X = 170;
