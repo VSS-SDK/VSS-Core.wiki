@@ -1,6 +1,6 @@
 Um estado, ou estado de jogo, é o conjunto de todas as informações sobre os objetos no campo de futebol. Esse pacote é enviado pelo VSS-Vision e pelo VSS-Simulator.
 
-Estado
+### Modelo
 ```cpp
 namespace vss {
     class State {
@@ -16,3 +16,7 @@ namespace vss {
     };
 }
 ```
+
+### Obtendo um estado
+
+### Enviando um estado
