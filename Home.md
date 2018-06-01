@@ -3,18 +3,18 @@
   * [Enums][domain-enums]
   * [Modelos Básicos][domain-basics]
   * [Modelos Completos][domain-completes]
-* [Estados][state]
-  * Obtendo estados
-  * Enviando estados
-* Comandos
+* [Estado de jogo][state]
+  * Obtendo um estado
+  * Enviando um estado
+* Comandos de Robôs
   * Obtendo comandos
   * Enviando comandos
-* Depurações
-  * Obtendo depurações
-  * Enviando depurações
+* Informações de Depuração
+  * Obtendo informações
+  * Enviando informações
 * Controles
-  * Obtendo controles
-  * Enviando controles
+  * Obtendo sinais de controle
+  * Enviando sinais de controle
 * Exemplos
   * C++
   * Rust
