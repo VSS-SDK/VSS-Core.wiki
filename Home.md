@@ -26,4 +26,4 @@
 [domain-basics]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#modelos-b%C3%A1sicos
 [domain-completes]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#modelos-completos
 
-[state]: https://github.com/SIRLab/VSS-Core/wiki/Estados
+[state]: https://github.com/SIRLab/VSS-Core/wiki/Estado-de-jogo
