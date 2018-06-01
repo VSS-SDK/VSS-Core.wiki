@@ -12,6 +12,28 @@ namespace vss {
 }
 ```
 
+## Enums
+
+Cores de Times
+```cpp
+namespace vss {
+    enum TeamType{
+        Yellow = 0,
+        Blue = 1
+    };
+}
+```
+
+Transformação de Coordenadas
+```cpp
+namespace vss {
+    enum FieldTransformationType{
+        None = 0,
+        Flip180Degrees = 1
+    };
+}
+```
+
 ## Modelos Básicos
 
 Ponto
