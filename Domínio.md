@@ -1,4 +1,5 @@
 ## Contantes
+**Nota: As coordenadas minimas e máximas serão parametrizáveis no futuro**
 
 Intervalos
 ```cpp
@@ -36,6 +37,7 @@ namespace vss {
 
 ## Modelos Básicos
 **Nota: Todos os modelos possuem implementação de std::cout**
+
 Ponto
 ```cpp
 namespace vss {
