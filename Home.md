@@ -1,4 +1,4 @@
-* [Domínio][https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio]
+* [Domínio][domain]
   * Constantes
   * Modelos
 * Estados
@@ -17,3 +17,5 @@
   * C++
   * Rust
   * Python
+
+[domain]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio
