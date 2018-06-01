@@ -1,4 +1,4 @@
-* Domínio
+* [Domínio][https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio]
   * Constantes
   * Modelos
 * Estados
