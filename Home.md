@@ -3,7 +3,7 @@
   * [Enums][domain-enums]
   * [Modelos Básicos][domain-basics]
   * [Modelos Completos][domain-completes]
-* Estados
+* [Estados][state]
   * Obtendo estados
   * Enviando estados
 * Comandos
@@ -25,3 +25,5 @@
 [domain-enums]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#enums
 [domain-basics]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#modelos-b%C3%A1sicos
 [domain-completes]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#modelos-completos
+
+[state]: https://github.com/SIRLab/VSS-Core/wiki/Estados
