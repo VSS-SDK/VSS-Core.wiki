@@ -16,10 +16,16 @@ namespace vss {
 
 Ponto2D
 ```cpp
-const int MIN_COORDINATE_X = 0;
-const int MAX_COORDINATE_X = 170;
-const int MIN_COORDINATE_Y = 0;
-const int MAX_COORDINATE_Y = 130;
-const int MIN_ANGLE_VALUE = 0;
-const int MAX_ANGLE_VALUE = 360;
+namespace vss {
+    class Point {
+    public:
+        Point();
+        Point(float x, float y);
+
+        friend std::ostream& operator<<(std::ostream& os, const Point& point);
+
+        float x;
+        float y;
+    };
+}
 ```
