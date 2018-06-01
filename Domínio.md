@@ -29,3 +29,18 @@ namespace vss {
     };
 }
 ```
+
+Pose2D
+```cpp
+namespace vss {
+    class Pose : public Point {
+    public:
+        Pose();
+        Pose(float x, float y, float angle);
+
+        friend std::ostream& operator<<(std::ostream& os, const Pose& pose);
+
+        float angle;
+    };
+}
+```
