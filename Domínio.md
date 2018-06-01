@@ -1,4 +1,3 @@
-**Nota: Todos os modelos possuem implementação de std::cout**
 ## Contantes
 
 Intervalos
@@ -36,7 +35,7 @@ namespace vss {
 ```
 
 ## Modelos Básicos
-
+**Nota: Todos os modelos possuem implementação de std::cout**
 Ponto
 ```cpp
 namespace vss {
@@ -134,6 +133,7 @@ namespace vss {
 ```
 
 ## Modelos Completos
+**Nota: Todos os modelos possuem implementação de std::cout**
 
 Estado
 ```cpp
