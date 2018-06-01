@@ -44,3 +44,36 @@ namespace vss {
     };
 }
 ```
+
+Ball
+```cpp
+namespace vss {
+    class Ball : public Point {
+    public:
+        Ball();
+        Ball(float x, float y, float speedX, float speedY);
+
+        friend std::ostream& operator<<(std::ostream& os, const Ball& ball);
+
+        float speedX;
+        float speedY;
+    };
+}
+```
+
+Robot
+```cpp
+namespace vss {
+    class Robot : public Pose {
+    public:
+        Robot();
+        Robot(float x, float y, float angle, float speedX, float speedY, float speedAngle);
+
+        friend std::ostream& operator<<(std::ostream& os, const Robot& robot);
+
+        float speedX;
+        float speedY;
+        float speedAngle;
+    };
+}
+```
