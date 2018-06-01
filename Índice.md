@@ -1,6 +1,6 @@
 * Domínio
-** Constantes
-** Modelos
+* * Constantes
+* * Modelos
 * Obtendo Estados
 * Enviando Comandos
 * Enviando Debug
