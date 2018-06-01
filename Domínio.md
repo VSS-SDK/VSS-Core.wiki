@@ -1,3 +1,4 @@
+**Nota: Todos os modelos possuem implementação de std::cout**
 ## Contantes
 
 Intervalos
