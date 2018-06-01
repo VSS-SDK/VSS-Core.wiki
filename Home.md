@@ -1,8 +1,8 @@
 * [Domínio][domain]
-  * Constantes
-  * Enums
-  * Modelos Básicos
-  * Modelos Completos
+  * [Constantes][domain-consts]
+  * [Enums][domain-enums]
+  * [Modelos Básicos][domain-basics]
+  * [Modelos Completos][domain-completes]
 * Estados
   * Obtendo estados
   * Enviando estados
@@ -21,3 +21,7 @@
   * Python
 
 [domain]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio
+[domain-consts]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#contantes
+[domain-enums]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#enums
+[domain-basics]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#modelos-b%C3%A1sicos
+[domain-completes]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#modelos-completos
