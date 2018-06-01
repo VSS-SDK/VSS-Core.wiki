@@ -93,7 +93,57 @@ namespace vss {
 }
 ```
 
+Velocidades
+```cpp
+namespace vss {
+    class WheelsCommand {
+    public:
+        WheelsCommand();
+        WheelsCommand(int id, float leftVel, float rightVel);
+
+        friend std::ostream& operator<<(std::ostream& os, const WheelsCommand& wheelsCommand);
+
+        int id;
+        float leftVel;
+        float rightVel;
+    };
+}
+```
+
 ## Modelos Completos
+
+Estado
+```cpp
+namespace vss {
+    class State {
+    public:
+        State();
+        State(Ball ball, std::vector<Robot> teamBlue, std::vector<Robot> teamYellow);
+
+        friend std::ostream& operator<<(std::ostream& os, const State& state);
+
+        Ball ball;
+        std::vector<Robot> teamBlue;
+        std::vector<Robot> teamYellow;
+    };
+}
+```
+
+Comando
+```cpp
+namespace vss {
+    class Command {
+    public:
+        Command();
+        Command(int id, std::vector<WheelsCommand> commands);
+
+        friend std::ostream& operator<<(std::ostream& os, const Command& command);
+
+        int id;
+        std::vector<WheelsCommand> commands;
+    };
+}
+```
 
 Depuração
 ```cpp
@@ -108,6 +158,24 @@ namespace vss {
         std::vector<Point> stepPoints;
         std::vector<Pose> finalPoses;
         std::vector<Path> paths;
+    };
+}
+```
+
+Controle
+```cpp
+namespace vss {
+    class Control {
+    public:
+        Control();
+        Control(bool paused, Ball ball, std::vector<Robot> teamYellow, std::vector<Robot> teamBlue);
+
+        friend std::ostream& operator<<(std::ostream& os, const Control& control);
+
+        bool paused;
+        Ball ball;
+        std::vector<Robot> teamYellow;
+        std::vector<Robot> teamBlue;
     };
 }
 ```
