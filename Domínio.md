@@ -1,4 +1,4 @@
-### Contantes
+## Contantes
 
 Intervalos
 ```cpp
@@ -12,9 +12,9 @@ namespace vss {
 }
 ```
 
-### Modelos
+## Modelos Básicos
 
-Ponto2D
+Ponto
 ```cpp
 namespace vss {
     class Point {
@@ -30,7 +30,7 @@ namespace vss {
 }
 ```
 
-Pose2D
+Pose
 ```cpp
 namespace vss {
     class Pose : public Point {
@@ -45,7 +45,22 @@ namespace vss {
 }
 ```
 
-Ball
+Caminho
+```cpp
+namespace vss {
+    class Path {
+    public:
+        Path();
+        Path(std::vector<Point> points);
+
+        friend std::ostream& operator<<(std::ostream& os, const Path& path);
+
+        std::vector<Point> points;
+    };
+}
+```
+
+Bola
 ```cpp
 namespace vss {
     class Ball : public Point {
@@ -61,7 +76,7 @@ namespace vss {
 }
 ```
 
-Robot
+Robô
 ```cpp
 namespace vss {
     class Robot : public Pose {
@@ -74,6 +89,25 @@ namespace vss {
         float speedX;
         float speedY;
         float speedAngle;
+    };
+}
+```
+
+## Modelos Completos
+
+Depuração
+```cpp
+namespace vss {
+    class Debug {
+    public:
+        Debug();
+        Debug(std::vector<Point> stepPoints, std::vector<Pose> finalPoses, std::vector<Path> paths);
+
+        friend std::ostream& operator<<(std::ostream& os, const Debug& debug);
+
+        std::vector<Point> stepPoints;
+        std::vector<Pose> finalPoses;
+        std::vector<Path> paths;
     };
 }
 ```
