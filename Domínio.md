@@ -1,3 +1,5 @@
+Aqui encontra-se o domínio do problema de futebol de robôs. Isto é, todas as contantes, enums e estrutura de dados que podem ser utilizadas pelo VSS-Core.
+
 ## Contantes
 **Nota: as coordenadas minimas e máximas serão parametrizáveis no futuro**
 
