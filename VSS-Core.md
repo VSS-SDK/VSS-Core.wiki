@@ -1,0 +1,19 @@
+* Domínio
+  * Constantes
+  * Modelos
+* Estados
+  * Obtendo estados
+  * Enviando estados
+* Comandos
+  * Obtendo comandos
+  * Enviando comandos
+* Depurações
+  * Obtendo depurações
+  * Enviando depurações
+* Controles
+  * Obtendo controles
+  * Enviando controles
+* Exemplos
+  * C++
+  * Rust
+  * Python
