@@ -9,7 +9,7 @@
 * [Comandos de Robôs][command]
   * Obtendo comandos
   * Enviando comandos
-* Informações de Depuração
+* [Informações de Depuração][debug]
   * Obtendo informações
   * Enviando informações
 * Controles
@@ -29,3 +29,5 @@
 [state]: https://github.com/SIRLab/VSS-Core/wiki/2.Estado-de-jogo
 
 [command]: https://github.com/SIRLab/VSS-Core/wiki/3.Comandos-de-Rob%C3%B4s
+
+[debug]: https://github.com/SIRLab/VSS-Core/wiki/4.Informa%C3%A7%C3%B5es-de-Depura%C3%A7%C3%A3o
