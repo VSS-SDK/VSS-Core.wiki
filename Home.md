@@ -6,7 +6,7 @@
 * [Estado de jogo][state]
   * Obtendo um estado
   * Enviando um estado
-* Comandos de Robôs
+* [Comandos de Robôs][command]
   * Obtendo comandos
   * Enviando comandos
 * Informações de Depuração
@@ -27,3 +27,5 @@
 [domain-completes]: https://github.com/SIRLab/VSS-Core/wiki/1.Dom%C3%ADnio#modelos-completos
 
 [state]: https://github.com/SIRLab/VSS-Core/wiki/2.Estado-de-jogo
+
+[command]: https://github.com/SIRLab/VSS-Core/wiki/3.Comandos-de-Rob%C3%B4s
