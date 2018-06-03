@@ -8,7 +8,7 @@
   * [Enviando um estado][state-set]
 * [Comandos de Robôs][command]
   * [Obtendo comandos][command-get]
-  * Enviando comandos
+  * [Enviando comandos][command-set]
 * [Informações de Depuração][debug]
   * Obtendo informações
   * Enviando informações
@@ -29,6 +29,7 @@
 
 [command]: https://github.com/SIRLab/VSS-Core/wiki/3.Comandos-de-Rob%C3%B4s
 [command-get]: https://github.com/SIRLab/VSS-Core/wiki/3.Comandos-de-Rob%C3%B4s#obtendo-comandos
+[command-set]: https://github.com/SIRLab/VSS-Core/wiki/3.Comandos-de-Rob%C3%B4s#enviando-comandos
 
 [debug]: https://github.com/SIRLab/VSS-Core/wiki/4.Informa%C3%A7%C3%B5es-de-Depura%C3%A7%C3%A3o
 
