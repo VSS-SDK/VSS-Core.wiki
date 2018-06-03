@@ -20,10 +20,10 @@
   * Rust
   * Python
 
-[domain]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio
-[domain-consts]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#contantes
-[domain-enums]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#enums
-[domain-basics]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#modelos-b%C3%A1sicos
-[domain-completes]: https://github.com/SIRLab/VSS-Core/wiki/Dom%C3%ADnio#modelos-completos
+[domain]: https://github.com/SIRLab/VSS-Core/wiki/1.Dom%C3%ADnio
+[domain-consts]: https://github.com/SIRLab/VSS-Core/wiki/1.Dom%C3%ADnio#contantes
+[domain-enums]: https://github.com/SIRLab/VSS-Core/wiki/1.Dom%C3%ADnio#enums
+[domain-basics]: https://github.com/SIRLab/VSS-Core/wiki/1.Dom%C3%ADnio#modelos-b%C3%A1sicos
+[domain-completes]: https://github.com/SIRLab/VSS-Core/wiki/1.Dom%C3%ADnio#modelos-completos
 
-[state]: https://github.com/SIRLab/VSS-Core/wiki/Estado-de-jogo
+[state]: https://github.com/SIRLab/VSS-Core/wiki/2.Estado-de-jogo
