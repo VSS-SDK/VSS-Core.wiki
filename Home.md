@@ -12,7 +12,7 @@
 * [Informações de Depuração][debug]
   * Obtendo informações
   * Enviando informações
-* Controles
+* [Controles][control]
   * Obtendo sinais de controle
   * Enviando sinais de controle
 * [Exemplos][samples]
@@ -28,3 +28,5 @@
 [command]: https://github.com/SIRLab/VSS-Core/wiki/3.Comandos-de-Rob%C3%B4s
 
 [debug]: https://github.com/SIRLab/VSS-Core/wiki/4.Informa%C3%A7%C3%B5es-de-Depura%C3%A7%C3%A3o
+
+[control]; https://github.com/SIRLab/VSS-Core/wiki/5.Controles
