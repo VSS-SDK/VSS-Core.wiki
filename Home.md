@@ -11,7 +11,7 @@
   * [Enviando comandos][command-set]
 * [Informações de Depuração][debug]
   * [Obtendo informações][debug-get]
-  * Enviando informações
+  * [Enviando informações][debug-set]
 * [Controles][control]
   * Obtendo sinais de controle
   * Enviando sinais de controle
@@ -33,6 +33,7 @@
 
 [debug]: https://github.com/SIRLab/VSS-Core/wiki/4.Informa%C3%A7%C3%B5es-de-Depura%C3%A7%C3%A3o
 [debug-get]: https://github.com/SIRLab/VSS-Core/wiki/4.Informa%C3%A7%C3%B5es-de-Depura%C3%A7%C3%A3o#obtendo-informa%C3%A7%C3%B5es
+[debug-set]: https://github.com/SIRLab/VSS-Core/wiki/4.Informa%C3%A7%C3%B5es-de-Depura%C3%A7%C3%A3o#enviando-informa%C3%A7%C3%B5es
 
 [control]: https://github.com/SIRLab/VSS-Core/wiki/5.Controles
 
