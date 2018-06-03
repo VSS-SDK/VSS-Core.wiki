@@ -16,9 +16,6 @@
   * Obtendo sinais de controle
   * Enviando sinais de controle
 * [Exemplos][samples]
-  * [Exemplo em C++][sampleCpp]
-  * Exemplo em Rust
-  * Exemplo em Python
 
 [domain]: https://github.com/SIRLab/VSS-Core/wiki/1.Dom%C3%ADnio
 [domain-consts]: https://github.com/SIRLab/VSS-Core/wiki/1.Dom%C3%ADnio#contantes
@@ -35,4 +32,3 @@
 [control]: https://github.com/SIRLab/VSS-Core/wiki/5.Controles
 
 [samples]: https://github.com/SIRLab/VSS-Core/wiki/6.Exemplos
-[sampleCpp]: https://github.com/SIRLab/VSS-SampleCpp
