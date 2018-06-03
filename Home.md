@@ -30,3 +30,5 @@
 [debug]: https://github.com/SIRLab/VSS-Core/wiki/4.Informa%C3%A7%C3%B5es-de-Depura%C3%A7%C3%A3o
 
 [control]: https://github.com/SIRLab/VSS-Core/wiki/5.Controles
+
+[samples]: https://github.com/SIRLab/VSS-Core/wiki/6.Exemplos
