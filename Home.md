@@ -7,7 +7,7 @@
   * [Obtendo um estado][state-get]
   * [Enviando um estado][state-set]
 * [Comandos de Robôs][command]
-  * [Obtendo comandos][get-command]
+  * [Obtendo comandos][command-get]
   * Enviando comandos
 * [Informações de Depuração][debug]
   * Obtendo informações
