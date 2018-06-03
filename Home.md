@@ -37,6 +37,6 @@
 
 [control]: https://github.com/SIRLab/VSS-Core/wiki/5.Controles
 [control-get]: https://github.com/SIRLab/VSS-Core/wiki/5.Controles#obtendo-sinais-de-controle
-[control-set]: https://github.com/SIRLab/VSS-Core/wiki/5.Controles#obtendo-sinais-de-controle
+[control-set]: https://github.com/SIRLab/VSS-Core/wiki/5.Controles#enviando-sinais-de-controle
 
 [samples]: https://github.com/SIRLab/VSS-Core/wiki/6.Exemplos
