@@ -5,7 +5,7 @@
   * [Modelos Completos][domain-completes]
 * [Estado de jogo][state]
   * [Obtendo um estado][state-get]
-  * Enviando um estado
+  * [Enviando um estado][state-set]
 * [Comandos de Robôs][command]
   * Obtendo comandos
   * Enviando comandos
@@ -25,6 +25,7 @@
 
 [state]: https://github.com/SIRLab/VSS-Core/wiki/2.Estado-de-jogo
 [state-get]: https://github.com/SIRLab/VSS-Core/wiki/2.Estado-de-jogo#obtendo-um-estado
+[state-set]: https://github.com/SIRLab/VSS-Core/wiki/2.Estado-de-jogo#enviando-um-estado
 
 [command]: https://github.com/SIRLab/VSS-Core/wiki/3.Comandos-de-Rob%C3%B4s
 
