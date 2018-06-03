@@ -13,8 +13,8 @@
   * [Obtendo informações][debug-get]
   * [Enviando informações][debug-set]
 * [Controles][control]
-  * Obtendo sinais de controle
-  * Enviando sinais de controle
+  * [Obtendo sinais de controle][control-get]
+  * [Enviando sinais de controle][control-set]
 * [Exemplos][samples]
 
 [domain]: https://github.com/SIRLab/VSS-Core/wiki/1.Dom%C3%ADnio
@@ -36,5 +36,7 @@
 [debug-set]: https://github.com/SIRLab/VSS-Core/wiki/4.Informa%C3%A7%C3%B5es-de-Depura%C3%A7%C3%A3o#enviando-informa%C3%A7%C3%B5es
 
 [control]: https://github.com/SIRLab/VSS-Core/wiki/5.Controles
+[control-get]: https://github.com/SIRLab/VSS-Core/wiki/5.Controles#obtendo-sinais-de-controle
+[control-set]: https://github.com/SIRLab/VSS-Core/wiki/5.Controles#obtendo-sinais-de-controle
 
 [samples]: https://github.com/SIRLab/VSS-Core/wiki/6.Exemplos
