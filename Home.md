@@ -15,10 +15,7 @@
 * Controles
   * Obtendo sinais de controle
   * Enviando sinais de controle
-* Exemplos
-  * C++
-  * Rust
-  * Python
+* [Exemplos][samples]
 
 [domain]: https://github.com/SIRLab/VSS-Core/wiki/1.Dom%C3%ADnio
 [domain-consts]: https://github.com/SIRLab/VSS-Core/wiki/1.Dom%C3%ADnio#contantes
