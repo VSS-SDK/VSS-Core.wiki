@@ -1,1 +1,1 @@
-https://vss-sdk.github.io/
+Documentation: https://vss-sdk.github.io/
